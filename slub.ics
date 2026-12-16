@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//malwinaikuba.pl//Slub//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:slub-malwina-kuba-20270709@malwinaikuba.pl
+DTSTAMP:20261012T000000Z
+DTSTART:20270709T130000Z
+DTEND:20270710T020000Z
+SUMMARY:Ślub Malwiny i Kuby
+LOCATION:Skansen Wsi Kieleckiej\, Tokarnia
+DESCRIPTION:Ślub o 15:00 w kościele na terenie skansenu\, potem wesele w R
+ estauracji Wilaneska. Wszystkie informacje: https://malwinaikuba.pl
+URL:https://malwinaikuba.pl
+END:VEVENT
+END:VCALENDAR

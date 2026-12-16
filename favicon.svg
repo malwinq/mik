@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Two interlocking wedding rings; the short arc redraws the left ring over the right one -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <circle cx="11.5" cy="17.5" r="9" stroke="#b0603c"/>
+    <circle cx="20.5" cy="14.5" r="9" stroke="#56664a"/>
+    <path d="M20.06 20.28A9 9 0 0 1 15.73 25.45" stroke="#b0603c"/>
+  </g>
+</svg>

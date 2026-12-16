@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malwina i Kuba · 9 lipca 2027</title>
+  <meta name="description" content="Ślub i wesele Malwiny i Kuby – 9 lipca 2027, Skansen Wsi Kieleckiej w Tokarni.">
+  <!-- Strona jest dostępna dla każdego z linkiem, ale prosimy wyszukiwarki, żeby jej nie indeksowały -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Italianno&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- Gałązka używana jako ozdobnik w kilku miejscach -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="sprig" viewBox="0 0 120 24">
+      <path d="M2 12h116" fill="none" stroke="currentColor" stroke-width="1"/>
+      <path d="M60 12c-6-9-14-10-20-8 4 5 11 8 20 8zm0 0c6-9 14-10 20-8-4 5-11 8-20 8zm0 0c-5 8-12 10-18 9 3-5 10-9 18-9zm0 0c5 8 12 10 18 9-3-5-10-9-18-9z" fill="currentColor" opacity=".85"/>
+    </symbol>
+  </svg>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="hero__content">
+      <p class="hero__greeting" id="greeting">Cześć! Fajnie, że będziecie z nami!</p>
+      <h1 class="hero__names">Malwina <span class="amp">i</span> Kuba</h1>
+      <p class="hero__date">9 lipca 2027 · godz. 15:00</p>
+      <p class="hero__place">Skansen Wsi Kieleckiej w Tokarni</p>
+
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div><span data-unit="days">–</span><small data-label="days">dni</small></div>
+        <div><span data-unit="hours">–</span><small>godz.</small></div>
+        <div><span data-unit="minutes">–</span><small>min</small></div>
+        <div><span data-unit="seconds">–</span><small>sek</small></div>
+      </div>
+
+      <div class="hero__actions">
+        <a class="btn btn--light" href="#rsvp">Potwierdź przybycie</a>
+        <div class="calendar-menu">
+          <button class="btn btn--ghost" type="button" id="calendar-toggle" aria-expanded="false" aria-controls="calendar-options">Dodaj do kalendarza</button>
+          <div class="calendar-menu__options" id="calendar-options" hidden>
+            <a id="google-calendar-link" target="_blank" rel="noopener">Kalendarz Google</a>
+            <a href="slub.ics" download="slub-malwiny-i-kuby.ics">Apple / Outlook (.ics)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="hero__scroll" href="#slub" aria-label="Przewiń w dół"></a>
+  </header>
+
+  <!-- ============ NAWIGACJA ============ -->
+  <nav class="nav" aria-label="Sekcje strony">
+    <a class="nav__brand" href="#top">M <span>&</span> K</a>
+    <div class="nav__links">
+      <a href="#slub">Ślub & wesele</a>
+      <a href="#mapka">Mapka</a>
+      <a href="#hotel">Hotel</a>
+      <a href="#skansen">Skansen</a>
+      <a href="#atrakcje">Atrakcje</a>
+      <a href="#rsvp" class="nav__rsvp">Potwierdź</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============ 1. ŚLUB & WESELE ============ -->
+    <section class="section" id="slub">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title">Ślub & wesele</h2>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+        </header>
+
+        <div class="split">
+          <ol class="timeline reveal">
+            <li class="timeline__minor">
+              <span class="timeline__time">przed mszą</span>
+              <h3>Błogosławieństwo</h3>
+              <p>Błogosławieństwo odbędzie się w kościele przed mszą</p>
+            </li>
+            <li class="timeline__main">
+              <span class="timeline__time">15:00</span>
+              <h3>Ślub</h3>
+              <p>Ślub odbędzie się o godz. 15:00 w kościele na terenie skansenu <a class="tag" href="#mapka" data-place="3">nr 3 na mapce</a></p>
+            </li>
+            <li>
+              <span class="timeline__time">po ślubie</span>
+              <h3>Wesele</h3>
+              <p>Po ślubie zapraszamy na wesele do Wilaneski <a class="tag" href="#mapka" data-place="1">nr 1 na mapce</a></p>
+            </li>
+          </ol>
+
+          <div class="photo-stack reveal">
+            <img src="images/kosciol.jpg" loading="lazy" alt="Drewniany kościół w skansenie w Tokarni">
+            <img src="images/wilaneska_chillout.jpg" loading="lazy" alt="Ogród Restauracji Wilaneska z leżakami i lampkami">
+          </div>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Jedzenie</h3>
+            <p>Jeśli macie jakieś alergie lub preferencje żywieniowe, to dajcie nam proszę znać – najprościej w <a class="link" href="#rsvp">formularzu</a>.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Dojeżdżacie autem?</h3>
+            <p>Jest parking przed hotelem, ale wszystkie auta mogą się nie zmieścić – wtedy zaparkujcie pod Wilaneską.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Dojeżdżacie nie-autem?</h3>
+            <p>Dajcie znać, czy potrzebujecie transportu z Kielc.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. MAPKA ============ -->
+    <section class="section section--paper" id="mapka">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title">Mapka</h2>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+        </header>
+
+        <div class="map-grid">
+          <figure class="map-figure reveal">
+            <img src="images/mapka.jpg" width="1523" height="967" loading="lazy"
+                 alt="Ilustrowana mapa okolicy skansenu: 1 – sala weselna w Restauracji Wilaneska, 2 – Hotel Cynamon, 3 – kościół, 4 – Ośmiorak">
+          </figure>
+
+          <ol class="legend reveal">
+            <li data-place="1">
+              <span class="pin pin--red">1</span><div><strong>Sala weselna</strong>Restauracja Wilaneska</div>
+            </li>
+            <li data-place="2">
+              <span class="pin pin--red">2</span><div><strong>Hotel Cynamon</strong>400 m od sali weselnej</div>
+            </li>
+            <li data-place="3">
+              <span class="pin pin--red">3</span><div><strong>Kościół pw. Matki Boskiej Pocieszenia</strong>na terenie skansenu, zaraz przy wejściu</div>
+            </li>
+            <li data-place="P">
+              <span class="pin pin--p">P</span><div><strong>Parkingi</strong>przed hotelem i pod Wilaneską</div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Jedna nawigacja dla wszystkich – miejsca są obok siebie.
+             data-lat / data-lng: parking przed Hotelem Cynamon; skrypt dodaje linki. -->
+        <div class="drive reveal">
+          <div>
+            <h3>Dojazd</h3>
+            <p>Wszystko jest blisko siebie, więc nawigacja prowadzi na parking przed Hotelem Cynamon.
+              Jeśli będzie pełny, zaparkujcie pod Wilaneską.</p>
+          </div>
+          <div class="directions" data-lat="50.7640034" data-lng="20.4424635" data-label="Parking – Hotel Cynamon">Nawiguj:</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. HOTEL ============ -->
+    <section class="section" id="hotel">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title">Hotel</h2>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+        </header>
+
+        <p class="lead center narrow reveal">
+          Wszyscy goście mają zapewniony <strong>nocleg i śniadanie</strong> po ślubie.
+          Jeśli nie chcecie zostawać na noc, dajcie nam proszę znać.
+        </p>
+
+        <div class="hotel reveal">
+          <div class="hotel__name">
+            <h3>Hotel Cynamon</h3>
+            <p>400 metrów od sali weselnej</p>
+            <a class="link" href="https://hotel-cynamon.pl/" target="_blank" rel="noopener">hotel-cynamon.pl ↗</a>
+          </div>
+          <dl class="hotel__times">
+            <div><dt>Zameldowanie</dt><dd>od 13:00</dd></div>
+            <div><dt>Wymeldowanie</dt><dd>do 10:00</dd></div>
+            <div><dt>Śniadanie</dt><dd>8:00 – 10:00</dd></div>
+          </dl>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Dzień wcześniej lub dłużej?</h3>
+            <p>Skontaktujcie się bezpośrednio z hotelem: <a class="link" href="tel:+48508452803">508 452 803</a></p>
+          </article>
+          <article class="card reveal">
+            <h3>Sklepy</h3>
+            <p>W budynku znajduje się Żabka, a obok jest Dino.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROŚBA: ZABAWKI ZAMIAST KWIATÓW ============ -->
+    <section class="section section--paper" id="prosba">
+      <div class="container narrow center reveal">
+        <img class="no-flowers" src="images/zamiast-kwiatow.png" width="662" height="273"
+             alt="Rysunek: przekreślony bukiet kwiatów, strzałka i pluszowy miś">
+        <h2 class="section__title">Zamiast kwiatów</h2>
+        <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+        <p class="lead">
+          Ten dzień ma dla naszej rodziny szczególne znaczenie. W związku z tym, zamiast kwiatów
+          prosimy o <strong>zabawki, maskotki lub artykuły plastyczne</strong>, które przekażemy do
+          Uniwersyteckiego Szpitala Dziecięcego w Krakowie-Prokocimiu, który jest nam wyjątkowo bliski.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 4. SKANSEN ============ -->
+    <section class="section" id="skansen">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title">Skansen</h2>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+        </header>
+
+        <div class="split split--reverse">
+          <ul class="facts reveal">
+            <li>Wszyscy goście mają <strong>opłacone wejście</strong> na teren skansenu – musicie tylko podać imię i nazwisko.</li>
+            <li>Skansen jest ogromny, ale kościół znajduje się <strong>zaraz przy wejściu</strong>.</li>
+            <li>Jeśli chcecie zwiedzić skansen (polecamy!), to lepiej zarezerwować sobie czas przed ślubem (1–2 godziny), bo skansen <strong>zamyka się o godz. 17</strong>.</li>
+            <li>Proponujemy nie zakładać szpilek :)</li>
+          </ul>
+          <figure class="photo reveal">
+            <img class="photo--right" src="images/skansen-wiatraki.jpg" loading="lazy" alt="Drewniane wiatraki w skansenie w Tokarni">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. ATRAKCJE ============ -->
+    <section class="section section--paper" id="atrakcje">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title">Atrakcje w okolicy</h2>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+          <p class="lead narrow">
+            Jeśli będziecie chcieli zostać na dłużej lub przyjechać wcześniej, to polecamy kilka miejsc w okolicy.
+            <a class="link" href="https://www.google.com/maps/d/u/0/edit?mid=1IdUoShZh2eof0X0CDsFrBhJU5DhI2_k&usp=sharing" target="_blank" rel="noopener">Mapa Google ↗</a>
+          </p>
+        </header>
+
+        <figure class="banner reveal">
+          <img src="images/checiny.jpg" loading="lazy" alt="Ruiny zamku w Chęcinach na wzgórzu">
+        </figure>
+
+        <!-- data-geo: współrzędne „szer.,dł.” z naszej mapy Google; skrypt robi z nich linki do map -->
+        <div class="attractions">
+          <div class="attractions__group reveal">
+            <h3><span>do 10 min</span> drogi</h3>
+            <ul>
+              <li><a data-geo="50.7975943,20.4596535">Zamek w Chęcinach</a></li>
+              <li><a data-geo="50.7825728,20.4662001">Centrum Nauki Leonardo da Vinci</a></li>
+              <li><a data-geo="50.8253388,20.4991312">Jaskinia Raj</a></li>
+              <li><a data-geo="50.7712744,20.4662241">Spływy kajakowe Nidą</a> – około 3–5 godzin, 15 km przez łąki i lasy</li>
+            </ul>
+          </div>
+
+          <div class="attractions__group reveal">
+            <h3><span>do 30 min</span> drogi – Kielce</h3>
+            <ul>
+              <li><a data-geo="50.8601727,20.6176231">Kadzielnia</a> – rezerwat przyrody ze Skałką Geologów, amfiteatrem, podziemną trasą turystyczną i siecią tyrolek</li>
+              <li><a data-geo="50.8713362,20.6319493">Rynek i deptak – ulica Sienkiewicza</a></li>
+              <li><a data-geo="50.8757211,20.6216513">Kosmiczny dworzec PKS</a> i <a data-geo="50.8741619,20.6184338">dworzec PKP</a> (tak, wieje) + <a data-geo="50.8724131,20.6149555">pomnik Majonezu Kieleckiego</a></li>
+              <li><a data-geo="50.8690854,20.6274231">Pałac na Wzgórzu Zamkowym – Muzeum Narodowe</a></li>
+            </ul>
+          </div>
+
+          <div class="attractions__group reveal">
+            <h3><span>do 1 h</span> drogi</h3>
+            <ul>
+              <li>Góry – łatwe wejścia, OK dla dzieci, piękne gołoborza
+                <ul>
+                  <li><a data-geo="50.891599,20.8967759">Łysica</a> – w Koronie Gór Polski · <a data-geo="50.9014826,20.8800983" data-label="Parking pod Łysicą">parking</a></li>
+                  <li><a data-geo="50.8601134,21.0477072">Łysa Góra / Święty Krzyż</a> – miejsce sabatów czarownic · <a data-geo="50.860477,21.0780934" data-label="Parking – Święty Krzyż">parking</a></li>
+                </ul>
+              </li>
+              <li><a data-geo="50.8600833,21.0831364">Park Legend Świętokrzyskich</a> – lokalne legendy i historia, ciekawe i dla dzieci, i dla dorosłych</li>
+              <li><a data-geo="50.8964425,20.8564744">Sabat Krajno</a> – park rozrywki i miniatur, raczej dla dzieci</li>
+              <li><a data-geo="51.0050681,20.8479828">Mauzoleum Martyrologii Wsi Polskich w Michniowie</a></li>
+              <li><a data-geo="50.9874526,20.6501515">Dąb Bartek</a></li>
+            </ul>
+          </div>
+
+          <div class="attractions__group reveal">
+            <h3><span>do 1 h 30 min</span> drogi</h3>
+            <ul>
+              <li><a data-geo="50.7140713,21.3104662">Zamek Krzyżtopór w Ujeździe</a> – warto</li>
+              <li><a data-geo="50.8863431,21.5325451">Żywe Muzeum Porcelany w Ćmielowie</a> – zwiedzanie + warsztaty</li>
+              <li><a data-geo="50.9722558,21.4900411">Muzeum Archeologiczne i Rezerwat Krzemionki</a> – kopalnie krzemienia pasiastego z epoki brązu, wpisane na listę UNESCO</li>
+              <li><a data-geo="51.0177839,21.5485759">JuraPark Bałtów</a> – park dinozaurów i rozrywki</li>
+              <li><a data-geo="50.5971328,21.1006114">Labirynt z kukurydzy (pole 4,5 ha) / Pałac Popielów w Kurozwękach</a>
+                <ul><li>Labirynt może jeszcze nie być otwarty, trzeba sprawdzić</li></ul>
+              </li>
+              <li><a data-geo="50.6456383,21.0456878">Jezioro Chańcza</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="map-embed reveal">
+          <iframe src="https://www.google.com/maps/d/embed?mid=1IdUoShZh2eof0X0CDsFrBhJU5DhI2_k"
+                  title="Interaktywna mapa Google z atrakcjami w okolicy"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <p class="center small">
+          <a class="link" href="https://www.google.com/maps/d/u/0/edit?mid=1IdUoShZh2eof0X0CDsFrBhJU5DhI2_k&usp=sharing" target="_blank" rel="noopener">Otwórz mapę w Google Maps ↗</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ RSVP ============ -->
+    <section class="section section--rsvp" id="rsvp">
+      <div class="container narrow">
+        <div class="rsvp-card reveal">
+          <header class="section__header">
+            <p class="eyebrow">RSVP</p>
+            <h2 class="section__title">Potwierdźcie przybycie</h2>
+            <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+            <p class="lead" id="rsvp-intro">Prosimy o potwierdzenie przybycia <strong>do 6 czerwca 2027</strong>.</p>
+          </header>
+
+          <p class="notice" id="rsvp-notice" hidden></p>
+
+          <form id="rsvp-form" novalidate>
+            <div id="guest-list"></div>
+
+            <button class="btn btn--outline add-guest" type="button" id="add-guest">+ Dodaj osobę</button>
+
+            <label class="field">
+              <span class="field__label">Wiadomość dla nas <em>(opcjonalnie)</em></span>
+              <textarea name="message" rows="3" placeholder="Pytania, uwagi, życzenia…"></textarea>
+            </label>
+
+            <!-- Pułapka na boty: ludzie tego pola nie widzą -->
+            <label class="hp" aria-hidden="true">Strona www<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+
+            <button class="btn btn--primary submit" type="submit">Wyślij odpowiedź</button>
+            <p class="form-status" id="rsvp-status" role="status"></p>
+          </form>
+
+          <div class="thanks" id="rsvp-thanks" hidden>
+            <h3>Dziękujemy!</h3>
+            <p id="rsvp-thanks-text"></p>
+          </div>
+
+          <p class="rsvp-phones">
+            Wolicie zadzwonić? Numery telefonu znajdziecie w zaproszeniu.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__names">Malwina <span>i</span> Kuba</p>
+    <p>Dajcie znać, jeśli będziecie mieć inne pytania :)</p>
+    <details class="credits">
+      <summary>Źródła zdjęć</summary>
+      <p>
+        Kościół: <a href="https://commons.wikimedia.org/wiki/File:Tokarnia,_ko%C5%9Bci%C3%B3%C5%82_z_Rogowa2_retouched.jpg">ImreKiss / Jackzor</a> (CC BY-SA 3.0) ·
+        Łąka: <a href="https://commons.wikimedia.org/wiki/File:Meadows_in_Skansen_Tokarnia_(3).jpg">MOs810</a> (CC BY-SA 4.0) ·
+        Chęciny: <a href="https://commons.wikimedia.org/wiki/File:Ch%C4%99ciny_zamek_bok.jpg">Arianus</a> (CC BY-SA 3.0) ·
+        pozostałe zdjęcia: nasze
+      </p>
+    </details>
+  </footer>
+
+  <!-- Szablon jednej osoby w formularzu RSVP (kopiowany przez JavaScript) -->
+  <template id="guest-template">
+    <fieldset class="guest">
+      <legend class="guest__legend">
+        <span class="guest__title">Osoba</span>
+        <button class="guest__remove" type="button" aria-label="Usuń osobę">Usuń</button>
+      </legend>
+
+      <label class="field guest__name-field">
+        <span class="field__label">Imię i nazwisko</span>
+        <input type="text" class="guest__name" autocomplete="name" required>
+      </label>
+
+      <div class="field">
+        <span class="field__label">Będziesz z nami?</span>
+        <div class="choice">
+          <label><input type="radio" value="yes" class="guest__attending" required> Będę!</label>
+          <label><input type="radio" value="no" class="guest__attending"> Niestety nie dam rady</label>
+        </div>
+      </div>
+
+      <div class="guest__details">
+        <label class="field">
+          <span class="field__label">Dieta</span>
+          <select class="guest__diet">
+            <option value="">Bez ograniczeń</option>
+            <option>Wegetariańska</option>
+            <option>Wegańska</option>
+            <option>Bezglutenowa</option>
+            <option>Bez laktozy</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field__label">Alergie / inne uwagi do jedzenia</span>
+          <input type="text" class="guest__allergies" placeholder="np. orzechy">
+        </label>
+        <div class="field">
+          <span class="field__label">Nocleg w hotelu po weselu</span>
+          <div class="choice">
+            <label><input type="radio" value="yes" class="guest__hotel" checked> Zostaję na noc</label>
+            <label><input type="radio" value="no" class="guest__hotel"> Nie zostaję</label>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+  </template>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
