@@ -140,6 +140,42 @@ function setupPlaces() {
   });
 }
 
+// ---------- Jasny / ciemny motyw ----------
+// Motyw ustawia już skrypt w <head> (zapamiętany wybór albo ustawienie systemu).
+// Tu: przycisk w menu, zapamiętanie wyboru i reagowanie na zmianę ustawienia systemu.
+function setupTheme() {
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  const system = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+
+  function apply(theme) {
+    root.dataset.theme = theme;
+    const label = theme === "dark" ? "Włącz jasny motyw" : "Włącz ciemny motyw";
+    button.setAttribute("aria-label", label);
+    button.title = label;
+    // kolor paska przeglądarki na telefonie = tło strony
+    if (themeColor) themeColor.content = getComputedStyle(root).getPropertyValue("--cream").trim();
+  }
+
+  function saved() {
+    try { return localStorage.getItem("theme"); } catch { return null; }
+  }
+
+  apply(root.dataset.theme === "dark" ? "dark" : "light");
+
+  button.addEventListener("click", () => {
+    const theme = root.dataset.theme === "dark" ? "light" : "dark";
+    apply(theme);
+    try { localStorage.setItem("theme", theme); } catch {}
+  });
+
+  // Dopóki gość nie wybrał sam, motyw podąża za ustawieniem systemu (np. automatyczny tryb nocny)
+  system?.addEventListener?.("change", (e) => {
+    if (saved() !== "dark" && saved() !== "light") apply(e.matches ? "dark" : "light");
+  });
+}
+
 // ---------- Podświetlanie aktywnej sekcji w menu + animacje ----------
 function setupScrollEffects() {
   const nav = document.querySelector(".nav__links");
@@ -447,6 +483,7 @@ async function setupRsvp() {
 
 // ---------- Start ----------
 startCountdown();
+setupTheme();
 setupCalendar();
 setupMapsLinks();
 setupPlaces();
